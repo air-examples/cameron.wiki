@@ -1,1 +1,1 @@
-Welcome to the cameron wiki!
+Welcome to the Cameron wiki!
